@@ -79,12 +79,14 @@ def head(title, desc, p, path, active="", image=None, robots=None, keywords=None
 <body>
 
 <header class="site-header" id="site-header">
-  <div class="wrap">
-    <a class="wordmark" href="{p}index.html" aria-label="AFTERLINE 홈">AFTERLINE</a>
-    <nav class="nav" aria-label="주요 메뉴">
+  <div class="wrap hdr">
+    <nav class="nav nav-l" aria-label="주요 메뉴">
       <a href="{p}index.html#services">Consultation</a>
       <a href="{p}index.html#approach">Approach</a>
       <a href="{p}index.html#cases">Cases</a>
+    </nav>
+    <a class="wordmark" href="{p}index.html" aria-label="AFTERLINE 홈">AFTERLINE</a>
+    <nav class="nav nav-r" aria-label="보조 메뉴">
       <a href="{p}column/index.html"{cur("column")}>Column</a>
       <a href="{p}check/index.html"{cur("check")}>Check</a>
       <a href="{p}index.html#faq">FAQ</a>
@@ -113,20 +115,28 @@ def foot(p, extra_js=""):
     return f"""
 <footer>
   <div class="wrap">
-    <div class="top">
-      <div>
-        <a class="wordmark" href="{p}index.html">AFTERLINE</a>
-        <p class="tag">Relationship Advisory</p>
+    <div class="ft-grid">
+      <div class="ft-brand">
+        <p class="ft-tag">Relationship Advisory</p>
+        <p class="ft-line">연락할지, 기다릴지, 정리할지.</p>
       </div>
-      <ul>
+      <div><p class="ft-h">Service</p><ul>
         <li><a href="{p}index.html#services">Consultation</a></li>
         <li><a href="{p}index.html#approach">Approach</a></li>
+        <li><a href="{p}index.html#cases">Cases</a></li>
+        <li><a href="{p}check/index.html">재회 가능성 진단</a></li>
+      </ul></div>
+      <div><p class="ft-h">Read</p><ul>
         <li><a href="{p}column/index.html">Column</a></li>
         <li><a href="{p}guide/index.html">재회상담 안내</a></li>
+        <li><a href="{p}index.html#faq">FAQ</a></li>
+      </ul></div>
+      <div><p class="ft-h">Policy</p><ul>
         <li><a href="{p}privacy.html">개인정보처리방침</a></li>
         <li><a href="{p}terms.html">이용약관 및 환불 규정</a></li>
-      </ul>
+      </ul></div>
     </div>
+    <p class="ft-mark" aria-hidden="true">AFTERLINE</p>
     <div class="legal">
       <p>애프터라인(AFTERLINE)은 재회상담, 이별상담, 재접촉 상담, 카톡 대화 분석을 전화로 진행하는 관계 컨설팅입니다.</p>
       <p>AFTERLINE은 재회를 보장하지 않으며, 상대의 차단과 거절 의사를 존중합니다.</p>
@@ -193,6 +203,11 @@ def list_item(c, photo=False):
             f'<span><h3>{escape(c["title"])}</h3><p>{escape(c["lead"])}</p></span>{img}</a></li>')
 
 
+def read_min(c):
+    text = c["lead"] + "".join(x[1] if isinstance(x[1], str) else json.dumps(x[1:], ensure_ascii=False) for x in c["body"])
+    return max(2, round(len(text) / 450))
+
+
 def column_page(c):
     same = [o for o in COLUMNS if o["cat"] == c["cat"] and o is not c][:2]
     others = [o for o in COLUMNS if o["cat"] != c["cat"]]
@@ -210,6 +225,7 @@ def column_page(c):
       <p class="crumbs"><a href="index.html">Column</a><span aria-hidden="true">/</span><a href="index.html#{c["cat"]}">{escape(CAT[c["cat"]])}</a></p>
       <h1>{escape(c["title"])}</h1>
       <p class="lead">{escape(c["lead"])}</p>
+      <p class="art-meta"><span>Afterline Column</span><span>{read_min(c)} min read</span></p>
     </div>
   </section>{photo}
   <section class="article-body">

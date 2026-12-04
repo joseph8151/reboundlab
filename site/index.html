@@ -112,12 +112,14 @@
 <body>
 
 <header class="site-header" id="site-header">
-  <div class="wrap">
-    <a class="wordmark" href="#top" aria-label="AFTERLINE 홈">AFTERLINE</a>
-    <nav class="nav" aria-label="주요 메뉴">
+  <div class="wrap hdr">
+    <nav class="nav nav-l" aria-label="주요 메뉴">
       <a href="#services">Consultation</a>
       <a href="#approach">Approach</a>
       <a href="#cases">Cases</a>
+    </nav>
+    <a class="wordmark" href="#top" aria-label="AFTERLINE 홈">AFTERLINE</a>
+    <nav class="nav nav-r" aria-label="보조 메뉴">
       <a href="column/index.html">Column</a>
       <a href="check/index.html">Check</a>
       <a href="#faq">FAQ</a>
@@ -144,22 +146,21 @@
 
   <!-- 01 Hero -->
   <section class="hero" aria-labelledby="hero-title">
-    <div class="wrap">
+    <div class="hero-grid">
       <div class="hero-text">
-        <div class="hero-brand">
-          <span class="wordmark" aria-hidden="true">AFTERLINE</span>
-          <span class="eyebrow plain">Relationship Advisory</span>
-        </div>
+        <p class="hero-meta"><span>No. 01</span><span>Relationship Advisory</span></p>
+        <p class="hero-kicker">Between contact, waiting, and letting go.</p>
         <h1 id="hero-title"><span>연락할지,</span> <span>기다릴지,</span> <span>정리할지.</span></h1>
         <p class="sub"><strong>이별 이후에는 감정보다 먼저 확인해야 할 것이 있습니다.</strong>마지막 대화와 연락의 흐름을 보고, 지금 필요한 다음 행동을 정리합니다.</p>
         <div class="cta-row" id="hero-cta">
           <a class="btn btn-primary" href="#apply">상담 시작하기 <span class="arr" aria-hidden="true">→</span></a>
-          <a class="btn btn-ghost" href="#situations">내 상황 먼저 보기</a>
+          <a class="btn btn-text" href="#situations">내 상황 먼저 보기</a>
         </div>
-        <p class="note">재회를 보장하지 않습니다.<br>관계의 현재 상태를 함께 확인합니다.</p>
+        <p class="note">재회를 보장하지 않습니다. 관계의 현재 상태를 함께 확인합니다.</p>
       </div>
-      <figure class="photo">
+      <figure class="hero-photo">
         <img src="images/hero.webp" width="1122" height="1402" alt="햇살이 드는 복도 벽에 기대어 스마트폰을 쥐고 생각에 잠긴 사람" fetchpriority="high">
+        <figcaption><span>Fig. 01</span>연락하기 전, 잠시 멈춘 오후</figcaption>
       </figure>
     </div>
   </section>
@@ -167,7 +168,11 @@
   <!-- 02 Brand Statement -->
   <section class="section statement" aria-label="브랜드 철학">
     <div class="wrap">
-      <blockquote class="reveal">다시 만나는 것보다,<br>다시 만날 수 있는 관계인지 먼저 봅니다.</blockquote>
+      <div class="statement-quote reveal">
+        <span class="quote-mark" aria-hidden="true">“</span>
+        <blockquote>다시 만나는 것보다,<br>다시 만날 수 있는 관계인지 먼저 봅니다.</blockquote>
+        <p class="signature">— AFTERLINE</p>
+      </div>
       <div class="body reveal">
         <p>이별 직후의 차단과 반복 연락 이후의 차단은 같은 의미가 아닙니다. 한 달의 공백기도 마지막 대화가 어떻게 끝났는지에 따라 다르게 봐야 합니다.</p>
         <p>AFTERLINE은 하나의 행동만 떼어 판단하지 않습니다. 두 사람이 어떻게 멀어졌고, 지금 관계가 어디에 있는지를 먼저 봅니다.</p>
@@ -179,7 +184,7 @@
   <section class="section" id="situations" aria-labelledby="situations-title">
     <div class="wrap">
       <div class="sec-head">
-        <span class="eyebrow">Situations</span>
+        <span class="eyebrow"><i>01</i>Situations</span>
         <h2 id="situations-title">이런 상황이라면</h2>
       </div>
       <ol class="toc">
@@ -212,7 +217,7 @@
   <section class="section" id="approach" aria-labelledby="approach-title">
     <div class="wrap split">
       <div class="sec-head" style="margin-bottom:0">
-        <span class="eyebrow">Approach</span>
+        <span class="eyebrow"><i>02</i>Approach</span>
         <h2 id="approach-title">하나의 신호로<br>관계를 판단하지 않습니다.</h2>
         <div class="approach-body">
           <p>스토리를 봤다는 이유만으로 미련이 있다고 말하지 않습니다.<br>차단이 풀렸다는 이유만으로 연락할 때라고 판단하지 않습니다.</p>
@@ -235,7 +240,7 @@
   <section class="section" id="timeline" aria-labelledby="timeline-title">
     <div class="wrap timeline-grid">
       <div class="timeline-intro">
-        <span class="eyebrow">Method</span>
+        <span class="eyebrow"><i>03</i>Method</span>
         <h2 id="timeline-title">The Timeline</h2>
         <p class="muted">관계는 한 장면보다 흐름에서 더 많은 것을 보여줍니다.</p>
       </div>
@@ -255,11 +260,11 @@
     <div class="wrap">
       <div class="services-head">
         <div class="sec-head">
-          <span class="eyebrow">Consultation</span>
+          <span class="eyebrow"><i>04</i>Consultation</span>
           <h2 id="services-title">상황에 맞는 상담을<br>네 가지로 나눕니다.</h2>
           <p>남성과 여성 모두 같은 기준으로 상담합니다. 가격은 상담 상품별로 따로 안내합니다.</p>
         </div>
-        <figure class="photo"><img src="images/consultation.webp" width="1122" height="1402" alt="밝은 식탁에 앉아 스마트폰을 보며 생각하는 사람" loading="lazy"></figure>
+        <figure class="photo-frame"><div class="photo"><img src="images/consultation.webp" width="1122" height="1402" alt="밝은 식탁에 앉아 스마트폰을 보며 생각하는 사람" loading="lazy"></div><figcaption><span>Fig. 02</span>답장을 보내기 전의 아침</figcaption></figure>
       </div>
       <div class="services">
         <article class="service" id="svc-breakup">
@@ -295,18 +300,18 @@
   <section class="section principles-sec" id="principles" aria-labelledby="principles-title">
     <div class="wrap split">
       <div class="sec-head" style="margin-bottom:0">
-        <span class="eyebrow">Our Principles</span>
+        <span class="eyebrow"><i>05</i>Our Principles</span>
         <h2 id="principles-title">AFTERLINE이<br>하지 않는 것</h2>
         <p>상담의 결과보다 먼저 지키는 기준입니다.</p>
       </div>
       <ol class="principles">
-        <li><span class="n">01</span><p>재회를 약속하지 않습니다.</p></li>
-        <li><span class="n">02</span><p>상대의 마음을 단정하지 않습니다.</p></li>
-        <li><span class="n">03</span><p>차단을 우회하는 방법을 안내하지 않습니다.</p></li>
-        <li><span class="n">04</span><p>불필요한 연락을 권하지 않습니다.</p></li>
-        <li><span class="n">05</span><p>불안을 이용해 반복 상담을 권하지 않습니다.</p></li>
-        <li><span class="n">06</span><p>확인할 수 있는 말과 행동을 중심으로 판단합니다.</p></li>
-        <li class="last"><span class="n">07</span><p>필요하다면 재회를 시도하지 않는 쪽도 선택지로 둡니다.</p></li>
+        <li><span class="n">I</span><p>재회를 약속하지 않습니다.</p></li>
+        <li><span class="n">II</span><p>상대의 마음을 단정하지 않습니다.</p></li>
+        <li><span class="n">III</span><p>차단을 우회하는 방법을 안내하지 않습니다.</p></li>
+        <li><span class="n">IV</span><p>불필요한 연락을 권하지 않습니다.</p></li>
+        <li><span class="n">V</span><p>불안을 이용해 반복 상담을 권하지 않습니다.</p></li>
+        <li><span class="n">VI</span><p>확인할 수 있는 말과 행동을 중심으로 판단합니다.</p></li>
+        <li class="last"><span class="n">VII</span><p>필요하다면 재회를 시도하지 않는 쪽도 선택지로 둡니다.</p></li>
       </ol>
     </div>
   </section>
@@ -315,11 +320,11 @@
   <section class="section" id="cases" aria-labelledby="cases-title">
     <div class="wrap">
       <div class="sec-head">
-        <span class="eyebrow">Cases</span>
+        <span class="eyebrow"><i>06</i>Cases</span>
         <h2 id="cases-title">결과보다 무엇을 먼저<br>확인했는지 기록합니다.</h2>
         <p>개인정보를 담지 않은 익명 사례입니다.</p>
       </div>
-      <figure class="photo cases-photo"><img src="images/cases.webp" width="1672" height="941" alt="밝은 카페에서 서로 떨어져 앉아 각자 생각에 잠긴 두 사람" loading="lazy"></figure>
+      <figure class="photo-frame cases-frame"><div class="photo cases-photo"><img src="images/cases.webp" width="1672" height="941" alt="밝은 카페에서 서로 떨어져 앉아 각자 생각에 잠긴 두 사람" loading="lazy"></div><figcaption><span>Fig. 03</span>같은 테이블, 다른 생각</figcaption></figure>
       <div class="cases">
         <article class="case">
           <p class="no">Case 01</p>
@@ -353,7 +358,7 @@
   <section class="section" id="column" aria-labelledby="column-title">
     <div class="wrap">
       <div class="sec-head">
-        <span class="eyebrow">Afterline Column</span>
+        <span class="eyebrow"><i>07</i>Afterline Column</span>
         <h2 id="column-title">이별 이후 자주 마주치는<br>장면을 하나씩 기록합니다.</h2>
       </div>
       <div class="col-feature">
@@ -385,7 +390,7 @@
   <section class="section" id="faq" aria-labelledby="faq-title">
     <div class="wrap split">
       <div class="sec-head" style="margin-bottom:0">
-        <span class="eyebrow">FAQ</span>
+        <span class="eyebrow"><i>08</i>FAQ</span>
         <h2 id="faq-title">자주 묻는 질문</h2>
         <p><a class="link-u" href="guide/index.html">재회상담 안내 자세히 보기</a></p>
       </div>
@@ -409,7 +414,7 @@
   <!-- 11 A Quiet Decision -->
   <section class="quiet" aria-label="A Quiet Decision">
     <div class="wrap">
-      <span class="eyebrow">A Quiet Decision</span>
+      <p class="quiet-en" aria-hidden="true">A Quiet Decision</p>
       <blockquote class="reveal">때로는 연락하는 것보다<br>연락하지 않기로 결정하는 것이 더 어렵습니다.</blockquote>
       <p class="reveal">AFTERLINE은 재회를 권하기 위해 상담하지 않습니다.<br>현재 관계를 보고 다음 행동을 정하기 위해 상담합니다.</p>
     </div>
@@ -420,7 +425,7 @@
     <div class="wrap">
       <div class="cta-top">
       <div class="cta-head">
-        <span class="eyebrow">Private Consultation</span>
+        <span class="eyebrow"><i>09</i>Private Consultation</span>
         <h2 id="consult-title">지금 필요한 다음 행동을<br>함께 정리합니다.</h2>
         <p>연락을 서두르기 전에 마지막 대화와 현재 관계의 흐름부터 확인합니다.</p>
         <div class="cta-row" id="consult-cta">
@@ -429,7 +434,7 @@
         </div>
         <p class="small">상담 내용은 비공개로 다룹니다.</p>
       </div>
-      <figure class="photo"><img src="images/closing.webp" width="1122" height="1402" alt="노을이 지는 강변 테라스에 앉아 있는 사람, 테이블 위의 스마트폰" loading="lazy"></figure>
+      <figure class="photo-frame"><div class="photo"><img src="images/closing.webp" width="1122" height="1402" alt="노을이 지는 강변 테라스에 앉아 있는 사람, 테이블 위의 스마트폰" loading="lazy"></div><figcaption><span>Fig. 04</span>서두르지 않는 저녁</figcaption></figure>
       </div>
       <div id="process">
         <ol class="process">
@@ -562,20 +567,28 @@
 
 <footer>
   <div class="wrap">
-    <div class="top">
-      <div>
-        <a class="wordmark" href="#top">AFTERLINE</a>
-        <p class="tag">Relationship Advisory</p>
+    <div class="ft-grid">
+      <div class="ft-brand">
+        <p class="ft-tag">Relationship Advisory</p>
+        <p class="ft-line">연락할지, 기다릴지, 정리할지.</p>
       </div>
-      <ul>
+      <div><p class="ft-h">Service</p><ul>
         <li><a href="#services">Consultation</a></li>
         <li><a href="#approach">Approach</a></li>
+        <li><a href="#cases">Cases</a></li>
+        <li><a href="check/index.html">재회 가능성 진단</a></li>
+      </ul></div>
+      <div><p class="ft-h">Read</p><ul>
         <li><a href="column/index.html">Column</a></li>
         <li><a href="guide/index.html">재회상담 안내</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul></div>
+      <div><p class="ft-h">Policy</p><ul>
         <li><a href="privacy.html">개인정보처리방침</a></li>
         <li><a href="terms.html">이용약관 및 환불 규정</a></li>
-      </ul>
+      </ul></div>
     </div>
+    <p class="ft-mark" aria-hidden="true">AFTERLINE</p>
     <div class="legal">
       <p>애프터라인(AFTERLINE)은 재회상담, 이별상담, 재접촉 상담, 카톡 대화 분석을 전화로 진행하는 관계 컨설팅입니다.</p>
       <p>AFTERLINE은 재회를 보장하지 않으며, 상대의 차단과 거절 의사를 존중합니다.</p>
